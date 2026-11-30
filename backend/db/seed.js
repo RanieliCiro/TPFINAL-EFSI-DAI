@@ -1,7 +1,7 @@
 import "dotenv/config";
 import { readFile } from "node:fs/promises";
 import bcrypt from "bcryptjs";
-import pool from "../src/db.js";
+import pool from "../src/config/db.js";
 
 const AVATAR_DEMO =
   "data:image/svg+xml;utf8," +

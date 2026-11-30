@@ -1,6 +1,6 @@
 import { Router } from "express";
-import { createReview, updateReview, deleteReview } from "../controllers/reviews.js";
-import { verificarToken } from "../middlewares/auth.js";
+import { createReview, updateReview, deleteReview } from "./reviews.controller.js";
+import { verificarToken } from "../../middlewares/auth.js";
 
 const router = Router();
 

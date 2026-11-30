@@ -1,6 +1,6 @@
 import { Router } from "express";
-import { searchMusic, getSong } from "../controllers/music.js";
-import { verificarToken } from "../middlewares/auth.js";
+import { searchMusic, getSong } from "./music.controller.js";
+import { verificarToken } from "../../middlewares/auth.js";
 
 const router = Router();
 
