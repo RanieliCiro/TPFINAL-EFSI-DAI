@@ -7,8 +7,8 @@ import {
   deleteCollection,
   addItem,
   removeItem,
-} from "../controllers/collections.js";
-import { verificarToken } from "../middlewares/auth.js";
+} from "./collections.controller.js";
+import { verificarToken } from "../../middlewares/auth.js";
 
 const router = Router();
 

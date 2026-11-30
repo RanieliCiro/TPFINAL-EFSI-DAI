@@ -1,14 +1,14 @@
 import "dotenv/config";
 import express from "express";
 import cors from "cors";
-import authRoutes from "./routes/auth.js";
-import libraryRoutes from "./routes/library.js";
-import activityRoutes from "./routes/activity.js";
-import statsRoutes from "./routes/stats.js";
-import collectionsRoutes from "./routes/collections.js";
-import musicRoutes from "./routes/music.js";
-import profileRoutes from "./routes/profile.js";
-import reviewsRoutes from "./routes/reviews.js";
+import authRoutes from "./modules/auth/auth.routes.js";
+import libraryRoutes from "./modules/library/library.routes.js";
+import activityRoutes from "./modules/activity/activity.routes.js";
+import statsRoutes from "./modules/stats/stats.routes.js";
+import collectionsRoutes from "./modules/collections/collections.routes.js";
+import musicRoutes from "./modules/music/music.routes.js";
+import profileRoutes from "./modules/profile/profile.routes.js";
+import reviewsRoutes from "./modules/reviews/reviews.routes.js";
 
 const app = express();
 const PORT = process.env.PORT || 3000;
